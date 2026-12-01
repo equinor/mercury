@@ -7,15 +7,15 @@ license-files = ["LICENSE.md"]
 dependencies = [
   "numpy~=2.5",
   "cachetools~=7.2",
-  "fastapi~=0.162",
+  "fastapi~=0.165",
   "pyjwt~=2.15",
   "pydantic~=2.14",
   "uvicorn~=0.54",
   "pydantic-settings~=2.16",
-  "azure-monitor-opentelemetry>=1.8.8",
+  "azure-monitor-opentelemetry>=1.8.12",
   "opentelemetry-api>=1.39.0",
   "opentelemetry-instrumentation-fastapi>=0.60b0",
-  "typer>=0.27.3",
+  "typer>=0.29.2",
   "rich~=15.0",
   "httpx2~=2.16",
 ]
@@ -24,10 +24,10 @@ dependencies = [
 dev = [
   "pre-commit>=4.7.0",
   "pytest>=9.1.1",
-  "ruff>=0.17.2",
+  "ruff>=0.17.6",
   "mkdocs-techdocs-core>=1.6.2",
   "types-cachetools>=7.0.0.20260518",
-  "ty>=0.0.97",
+  "ty>=0.0.109",
 ]
 
 [tool.uv]
