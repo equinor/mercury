@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.2.2](https://github.com/equinor/mercury/compare/v1.2.1...v1.2.2) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @kubb/plugin-fetch from 5.11.0 to 6.5.0 in /web ([4ae27a3](https://github.com/equinor/mercury/commit/4ae27a31136725fb4995a82bd17f63c79a25b593))
+* **deps-dev:** bump @testing-library/jest-dom in /web ([0d85ed2](https://github.com/equinor/mercury/commit/0d85ed27c037da335eceabe255d2b4e7f1664e6f))
+* **deps-dev:** bump jsdom from 30.1.3 to 31.3.0 in /web ([9e70b47](https://github.com/equinor/mercury/commit/9e70b471e34e42b50b6bb8fb718aeaee31a8d0ac))
+* **deps-dev:** bump vite-plugin-checker from 0.14.5 to 1.1.0 in /web ([2810a51](https://github.com/equinor/mercury/commit/2810a51e2f139fba96573505789eca170194c9de))
+* **deps:** bump actions/create-github-app-token in /.github/workflows ([087f65c](https://github.com/equinor/mercury/commit/087f65ceb9b5470d9d019cf7621371e3b4eb7174))
+* **deps:** bump cachetools from 7.2.8 to 8.0.5 in /api ([e7b8a81](https://github.com/equinor/mercury/commit/e7b8a81f4105295f00e32983de6adf7ad7dedd4e))
+* **deps:** bump docker/login-action in /.github/workflows ([19c8bf0](https://github.com/equinor/mercury/commit/19c8bf096481b3a2903f4624649c63cb129318f3))
+* **deps:** bump equinor/radix-github-actions in /.github/workflows ([43fb4c2](https://github.com/equinor/mercury/commit/43fb4c20df71cd21dc1f606b4099a97ff6aee660))
+* **deps:** bump filelock from 4.2.7 to 4.3.0 in /api ([c3b0f65](https://github.com/equinor/mercury/commit/c3b0f65b05e35918eede0203cf01c3625b85b5bf))
+* **deps:** bump jdx/mise-action in /.github/workflows ([1c84b8f](https://github.com/equinor/mercury/commit/1c84b8f65872cf9631763f12a3c84c034c879c9d))
+* **deps:** bump the back-end group across 1 directory with 9 updates ([bdc719d](https://github.com/equinor/mercury/commit/bdc719d56e15376aa471bfd9afafec060d0a45c8))
+* **deps:** bump the dockerfile group across 2 directories with 2 updates ([3fd86d4](https://github.com/equinor/mercury/commit/3fd86d44a5810fa06bfb3c31fa5668dfa1236847))
+
 ## [1.2.1](https://github.com/equinor/mercury/compare/v1.2.0...v1.2.1) (2026-11-24)
 
 
