@@ -6,7 +6,7 @@ requires-python = ">=3.13"
 license-files = ["LICENSE.md"]
 dependencies = [
   "numpy~=2.5",
-  "cachetools~=7.2",
+  "cachetools~=8.0",
   "fastapi~=0.162",
   "pyjwt~=2.15",
   "pydantic~=2.14",
