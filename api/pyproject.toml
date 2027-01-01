@@ -25,7 +25,7 @@ dev = [
   "pre-commit>=4.7.0",
   "pytest>=9.1.1",
   "ruff>=0.17.7",
-  "mkdocs-techdocs-core>=1.6.2",
+  "mkdocs-techdocs-core>=2.0.0",
   "types-cachetools>=7.0.0.20260518",
   "ty>=0.0.97",
 ]
