@@ -27,7 +27,7 @@ dev = [
   "ruff>=0.17.7",
   "mkdocs-techdocs-core>=1.6.2",
   "types-cachetools>=7.0.0.20260518",
-  "ty>=0.0.97",
+  "ty>=1.5.0",
 ]
 
 [tool.uv]
