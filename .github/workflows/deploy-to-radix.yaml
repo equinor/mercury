@@ -39,7 +39,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: "Setup: radix CLI (RX)"
-        uses: equinor/radix-github-actions@cddafe425e85ab9bc44bde9303c1b3fcc15aafff # v2
+        uses: equinor/radix-github-actions@7aa019918daa161fc0d334e1291af5388ca20506 # v2
 
       - name: "Run: Validate radix config"
         run: rx validate radix-config
@@ -52,7 +52,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: "Setup: radix CLI (RX)"
-        uses: equinor/radix-github-actions@cddafe425e85ab9bc44bde9303c1b3fcc15aafff # v2
+        uses: equinor/radix-github-actions@7aa019918daa161fc0d334e1291af5388ca20506 # v2
         with:
           azure_client_id: ${{ env.AZURE_CLIENT_ID }}
 
